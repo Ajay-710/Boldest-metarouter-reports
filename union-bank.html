@@ -522,11 +522,11 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Site Observed</div>
-          <div class="m-v">https://www.fnb-online.com/union</div>
+          <div class="m-v">https://www.usbank.com/index.html</div>
         </div>
         <div class="meta-item">
           <div class="m-k">Consent Platform</div>
-          <div class="m-v">Usercentrics</div>
+          <div class="m-v">OneTrust</div>
         </div>
         <div class="meta-item">
           <div class="m-k">Category</div>
@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,17 +552,17 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;1 ad platform (Google Ads / DoubleClick) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;7 ad platforms (Adobe Audience Manager, LinkedIn Insight, Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust.&rdquo;</p>
         </div>
 
         <div class="split-2">
           <div class="col-block">
             <h3>What Is Already Working Well</h3>
-            <ul class="editorial-list"><li>Union Bank has already invested in Usercentrics, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your existing analytics and marketing stack is already instrumented and ready for server-side consent governance.</li><li>Nothing you own needs to be replaced: Usercentrics stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
+            <ul class="editorial-list"><li>Union Bank has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Global Privacy Control (Sec-GPC: 1) is actively respected — zero external ad endpoints fired under GPC.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Google Ads / DoubleClick) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Google Ads / DoubleClick) loads before a visitor makes a choice in Usercentrics</li></ul>
+            <ul class="editorial-list"><li>7 ad platforms (Adobe Audience Manager, LinkedIn Insight, Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust</li><li>On the Find a Doctor / Provider page (/locations/search/), Adobe Audience Manager, LinkedIn Insight, Meta (Facebook Pixel) receive page activity</li><li>On the Condition / Treatment page (/bank-accounts/checking-accounts/overdrafts.html), Adobe Audience Manager, Amazon Ads, LinkedIn Insight receive page activity</li><li>1 tracking cookie (_fbp) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -588,8 +588,8 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>7 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Snapchat, The Trade Desk</td>
         </tr>
         
         <tr>
@@ -602,26 +602,65 @@
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
+          <td class="vendor-col">None observed</td>
         </tr>
         
         <tr>
           <td class="num-col">04</td>
           <td class="cond-col">After &#x27;Do Not Sell or Share&#x27; Opt-Out</td>
-          <td class="state-col"><span class="status status-na"><span class="dot"></span>Not Surfaced</span></td>
-          <td class="vendor-col">Footer opt-out link not surfaced on initial arrival</td>
+          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
+          <td class="vendor-col">None observed</td>
+        </tr>
+        
+        <tr>
+          <td class="num-col">05</td>
+          <td class="cond-col">Sub-Page — Find a Doctor / Provider (/locations/search/)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Snapchat</td>
+        </tr>
+        
+        <tr>
+          <td class="num-col">06</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/bank-accounts/checking-accounts/overdrafts.html)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>8 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager, Amazon Ads, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Reddit, The Trade Desk</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>_fbp</strong></td>
+          <td>Meta Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">usbank.com</td>
+          <td class="mono">90.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
       <section class="section">
         <div class="sec-head">
           <div class="sec-num">03 / Architecture</div>
-          <h2 class="sec-title">The fix in three steps — alongside Usercentrics</h2>
+          <h2 class="sec-title">The fix in three steps — alongside OneTrust</h2>
         </div>
 
         <div class="steps-row">
@@ -633,7 +672,7 @@
           <div class="step-col">
             <div class="step-idx">02</div>
             <h4>Carry every choice through automatically</h4>
-            <p>Read preferences directly from Usercentrics, Global Privacy Control headers, and 'Do Not Sell' signals before forwarding any event downstream.</p>
+            <p>Read preferences directly from OneTrust, Global Privacy Control headers, and 'Do Not Sell' signals before forwarding any event downstream.</p>
           </div>
           <div class="step-col">
             <div class="step-idx">03</div>
@@ -676,6 +715,26 @@
             <span class="zoom-hint">Expand &nearr;</span>
           </figcaption>
         </figure>
+        
+        <figure class="shot" onclick="openLightbox('shots/union-bank/test4_do_not_sell.png', '04 / After &#x27;Do Not Sell or Share&#x27;')">
+          <div class="shot-frame">
+            <img src="shots/union-bank/test4_do_not_sell.png" alt="04 / After &#x27;Do Not Sell or Share&#x27;" loading="lazy" />
+          </div>
+          <figcaption>
+            <span>04 / After &#x27;Do Not Sell or Share&#x27;</span>
+            <span class="zoom-hint">Expand &nearr;</span>
+          </figcaption>
+        </figure>
+        
+        <figure class="shot" onclick="openLightbox('shots/union-bank/test5_sensitive_page.png', '05 / Sensitive Service Page')">
+          <div class="shot-frame">
+            <img src="shots/union-bank/test5_sensitive_page.png" alt="05 / Sensitive Service Page" loading="lazy" />
+          </div>
+          <figcaption>
+            <span>05 / Sensitive Service Page</span>
+            <span class="zoom-hint">Expand &nearr;</span>
+          </figcaption>
+        </figure>
         </div>
       </section>
       
@@ -699,24 +758,73 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
+          <td><strong>Pinterest</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">2</td>
-          <td class="mono">ad.doubleclick.net, stats.g.doubleclick.net</td>
+          <td class="mono">5</td>
+          <td class="mono">ct.pinterest.com, s.pinimg.com</td>
         </tr>
         
         <tr>
-          <td><strong>Quantum Metric</strong></td>
-          <td><span class="cat-label">Session Replay</span></td>
-          <td class="mono">7</td>
-          <td class="mono">cdn.quantummetric.com, ingest.quantummetric.com</td>
+          <td><strong>Meta (Facebook Pixel)</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">3</td>
+          <td class="mono">connect.facebook.net, www.facebook.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Adobe Audience Manager</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">adobedc.demdex.net</td>
+        </tr>
+        
+        <tr>
+          <td><strong>LinkedIn Insight</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">snap.licdn.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Microsoft Advertising (Bing)</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">bat.bing.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Snapchat</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">sc-static.net</td>
+        </tr>
+        
+        <tr>
+          <td><strong>The Trade Desk</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">js.adsrvr.org</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Adobe Analytics / Edge</strong></td>
+          <td><span class="cat-label">Analytics</span></td>
+          <td class="mono">1</td>
+          <td class="mono">smetrics.usbank.com</td>
         </tr>
         
         <tr>
           <td><strong>Google Analytics (GA4)</strong></td>
           <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">5</td>
-          <td class="mono">analytics.google.com, www.googletagmanager.com</td>
+          <td class="mono">1</td>
+          <td class="mono">www.googletagmanager.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Quantum Metric</strong></td>
+          <td><span class="cat-label">Session Replay</span></td>
+          <td class="mono">1</td>
+          <td class="mono">cdn.quantummetric.com</td>
         </tr>
         </tbody>
           </table>
@@ -730,12 +838,12 @@
   <footer class="closer">
     <div class="wrap closer-inner">
       <div>
-        <h2>Keep Usercentrics. Close the execution gap.</h2>
+        <h2>Keep OneTrust. Close the execution gap.</h2>
         <p>Prepared exclusively for Union Bank by Boldest. Happy to walk through the live network trace with your digital and privacy teams in 15 minutes.</p>
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

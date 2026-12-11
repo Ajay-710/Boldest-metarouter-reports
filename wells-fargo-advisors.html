@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,17 +552,17 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;Adobe Audience Manager still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;.&rdquo;</p>
         </div>
 
         <div class="split-2">
           <div class="col-block">
             <h3>What Is Already Working Well</h3>
-            <ul class="editorial-list"><li>Wells Fargo Advisors has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your &#x27;Do Not Sell or Share&#x27; opt-out path is respected cleanly — zero ad platforms fired after opting out.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
+            <ul class="editorial-list"><li>Wells Fargo Advisors has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your existing analytics and marketing stack is already instrumented and ready for server-side consent governance.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/services/compare.htm), Adobe Audience Manager receive page activity</li></ul>
+            <ul class="editorial-list"><li>Adobe Audience Manager still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;</li><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/services/compare.htm), Adobe Audience Manager receive page activity</li><li>On the Internal Page page (/online-access/signon.htm), Adobe Audience Manager receive page activity</li><li>2 tracking cookies (AMCVS_68233E035A04BBD20A495C8B%40AdobeOrg, AMCV_68233E035A04BBD20A495C8B%40AdobeOrg) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -609,19 +609,59 @@
         <tr>
           <td class="num-col">04</td>
           <td class="cond-col">After &#x27;Do Not Sell or Share&#x27; Opt-Out</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/services/compare.htm)</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/services/compare.htm)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager</td>
+        </tr>
+        
+        <tr>
+          <td class="num-col">06</td>
+          <td class="cond-col">Sub-Page — Internal Page (/online-access/signon.htm)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
           <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>AMCVS_68233E035A04BBD20A495C8B%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">wellsfargoadvisors.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCV_68233E035A04BBD20A495C8B%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">wellsfargoadvisors.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -728,7 +768,7 @@
         <tr>
           <td><strong>Adobe Audience Manager</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">1</td>
+          <td class="mono">3</td>
           <td class="mono">dpm.demdex.net</td>
         </tr>
         
@@ -755,7 +795,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

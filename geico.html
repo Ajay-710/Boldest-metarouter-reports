@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>Meta (Facebook Pixel), Snapchat still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;</li><li>6 ad platforms (Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled</li><li>6 ad platforms (Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust</li><li>On the Booking / Appointment page (/contact-us/), Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li></ul>
+            <ul class="editorial-list"><li>Meta (Facebook Pixel), Snapchat still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;</li><li>6 ad platforms (Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled</li><li>6 ad platforms (Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust</li><li>On the Booking / Appointment page (/contact-us/), Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li><li>On the Internal Page page (/about/pressreleases/2026/20261202/), Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li><li>5 tracking cookies (_ga_session, _scid, _scid_r, _gcl_au) were stored in the browser before any visitor consent choice</li><li>1 tracking identifier (_gcl_ls) were written to browser storage (localStorage/sessionStorage) before consent</li></ul>
           </div>
         </div>
       </section>
@@ -615,13 +615,85 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/contact-us/)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/contact-us/)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel), Pinterest, Snapchat, The Trade Desk</td>
+        </tr>
+        
+        <tr>
+          <td class="num-col">06</td>
+          <td class="cond-col">Sub-Page — Internal Page (/about/pressreleases/2026/20261202/)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
           <td class="vendor-col">Amazon Ads, Google Ads / DoubleClick, Meta (Facebook Pixel), Pinterest, Snapchat, The Trade Desk</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>_ga_session</strong></td>
+          <td>Google Analytics</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">geico.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_scid</strong></td>
+          <td>Snapchat Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">geico.com</td>
+          <td class="mono">395.7d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_scid_r</strong></td>
+          <td>Snapchat Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">geico.com</td>
+          <td class="mono">395.7d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_gcl_au</strong></td>
+          <td>Google Ads / DoubleClick</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">geico.com</td>
+          <td class="mono">90.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_fbp</strong></td>
+          <td>Meta Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">geico.com</td>
+          <td class="mono">90.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_gcl_ls</strong></td>
+          <td>Google Ads</td>
+          <td><span class="cat-label">localStorage</span></td>
+          <td class="mono">Browser Storage</td>
+          <td class="mono">Persistent</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -726,16 +798,9 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Snapchat</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">16</td>
-          <td class="mono">pixel.tapad.com, sc-static.net</td>
-        </tr>
-        
-        <tr>
           <td><strong>Google Ads / DoubleClick</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">7</td>
+          <td class="mono">5</td>
           <td class="mono">2992003.fls.doubleclick.net, ad.doubleclick.net</td>
         </tr>
         
@@ -747,9 +812,16 @@
         </tr>
         
         <tr>
+          <td><strong>Snapchat</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">3</td>
+          <td class="mono">tr.snapchat.com</td>
+        </tr>
+        
+        <tr>
           <td><strong>Amazon Ads</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">2</td>
+          <td class="mono">1</td>
           <td class="mono">s.amazon-adsystem.com</td>
         </tr>
         
@@ -768,17 +840,17 @@
         </tr>
         
         <tr>
-          <td><strong>Quantum Metric</strong></td>
-          <td><span class="cat-label">Session Replay</span></td>
-          <td class="mono">8</td>
-          <td class="mono">cdn.quantummetric.com, ingest.quantummetric.com</td>
+          <td><strong>Google Analytics (GA4)</strong></td>
+          <td><span class="cat-label">Analytics</span></td>
+          <td class="mono">2</td>
+          <td class="mono">www.googletagmanager.com</td>
         </tr>
         
         <tr>
-          <td><strong>Google Analytics (GA4)</strong></td>
-          <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">3</td>
-          <td class="mono">analytics.google.com, www.googletagmanager.com</td>
+          <td><strong>Quantum Metric</strong></td>
+          <td><span class="cat-label">Session Replay</span></td>
+          <td class="mono">1</td>
+          <td class="mono">cdn.quantummetric.com</td>
         </tr>
         </tbody>
           </table>
@@ -797,7 +869,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

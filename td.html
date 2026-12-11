@@ -522,7 +522,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Site Observed</div>
-          <div class="m-v">https://www.td.com/ca/en/personal-banking</div>
+          <div class="m-v">https://www.td.com/us/en/personal-banking</div>
         </div>
         <div class="meta-item">
           <div class="m-k">Consent Platform</div>
@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,17 +552,17 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;1 ad platform (Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
         </div>
 
         <div class="split-2">
           <div class="col-block">
             <h3>What Is Already Working Well</h3>
-            <ul class="editorial-list"><li>TD has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your &#x27;Do Not Sell or Share&#x27; opt-out path is respected cleanly — zero ad platforms fired after opting out.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
+            <ul class="editorial-list"><li>TD has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your existing analytics and marketing stack is already instrumented and ready for server-side consent governance.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/ca/fr/services-bancaires-personnels), Adobe Audience Manager receive page activity</li><li>On the Booking / Appointment page (/ca/en/personal-banking), Adobe Audience Manager receive page activity</li></ul>
+            <ul class="editorial-list"><li>1 ad platform (Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/us/en/personal-banking/student-services), Meta (Facebook Pixel) receive page activity</li><li>On the Booking / Appointment page (/us/en/personal-banking/bill-pay), Meta (Facebook Pixel) receive page activity</li><li>1 tracking cookie (mbox) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -589,46 +589,71 @@
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager</td>
+          <td class="vendor-col">Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">02</td>
           <td class="cond-col">After Selecting &#x27;Reject All&#x27;</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-na"><span class="dot"></span>Not Surfaced</span></td>
+          <td class="vendor-col">No 1-click reject control surfaced on initial arrival</td>
         </tr>
         
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager</td>
+          <td class="vendor-col">Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">04</td>
           <td class="cond-col">After &#x27;Do Not Sell or Share&#x27; Opt-Out</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-na"><span class="dot"></span>Not Surfaced</span></td>
+          <td class="vendor-col">Footer opt-out link not surfaced on initial arrival</td>
         </tr>
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/ca/fr/services-bancaires-personnels)</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/us/en/personal-banking/student-services)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager</td>
+          <td class="vendor-col">Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/ca/en/personal-banking)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/us/en/personal-banking/bill-pay)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager</td>
+          <td class="vendor-col">Meta (Facebook Pixel)</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>mbox</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">td.com</td>
+          <td class="mono">0.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -681,32 +706,12 @@
           </figcaption>
         </figure>
         
-        <figure class="shot" onclick="openLightbox('shots/td/test2_after_reject.png', '02 / After Clicking &#x27;Reject All&#x27;')">
-          <div class="shot-frame">
-            <img src="shots/td/test2_after_reject.png" alt="02 / After Clicking &#x27;Reject All&#x27;" loading="lazy" />
-          </div>
-          <figcaption>
-            <span>02 / After Clicking &#x27;Reject All&#x27;</span>
-            <span class="zoom-hint">Expand &nearr;</span>
-          </figcaption>
-        </figure>
-        
         <figure class="shot" onclick="openLightbox('shots/td/test3_gpc_on.png', '03 / Global Privacy Control (Sec-GPC: 1)')">
           <div class="shot-frame">
             <img src="shots/td/test3_gpc_on.png" alt="03 / Global Privacy Control (Sec-GPC: 1)" loading="lazy" />
           </div>
           <figcaption>
             <span>03 / Global Privacy Control (Sec-GPC: 1)</span>
-            <span class="zoom-hint">Expand &nearr;</span>
-          </figcaption>
-        </figure>
-        
-        <figure class="shot" onclick="openLightbox('shots/td/test4_do_not_sell.png', '04 / After &#x27;Do Not Sell or Share&#x27;')">
-          <div class="shot-frame">
-            <img src="shots/td/test4_do_not_sell.png" alt="04 / After &#x27;Do Not Sell or Share&#x27;" loading="lazy" />
-          </div>
-          <figcaption>
-            <span>04 / After &#x27;Do Not Sell or Share&#x27;</span>
             <span class="zoom-hint">Expand &nearr;</span>
           </figcaption>
         </figure>
@@ -743,10 +748,24 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Adobe Audience Manager</strong></td>
+          <td><strong>Meta (Facebook Pixel)</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">8</td>
+          <td class="mono">connect.facebook.net</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Adobe Analytics / Edge</strong></td>
+          <td><span class="cat-label">Analytics</span></td>
+          <td class="mono">5</td>
+          <td class="mono">tdbankfinancialgroup.tt.omtrdc.net</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Google Analytics (GA4)</strong></td>
+          <td><span class="cat-label">Analytics</span></td>
           <td class="mono">1</td>
-          <td class="mono">dpm.demdex.net</td>
+          <td class="mono">www.googletagmanager.com</td>
         </tr>
         </tbody>
           </table>
@@ -765,7 +784,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

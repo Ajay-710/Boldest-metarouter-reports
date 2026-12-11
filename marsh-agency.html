@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,7 +552,7 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;Google Ads / DoubleClick still receive visitor activity after selecting &#x27;Reject all&#x27;.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
         </div>
 
         <div class="split-2">
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>Google Ads / DoubleClick still receive visitor activity after selecting &#x27;Reject all&#x27;</li><li>1 ad platform (Google Ads / DoubleClick) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Google Ads / DoubleClick) loads before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/content/mma/americas/us/en_us/insights/details/cybersecurity-advisory-services.html), Google Ads / DoubleClick receive page activity</li><li>On the Find a Doctor / Provider page (/us/locations.html), Google Ads / DoubleClick receive page activity</li></ul>
+            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/content/mma/americas/us/en_us/insights/details/cybersecurity-advisory-services.html), Adobe Audience Manager receive page activity</li><li>On the Find a Doctor / Provider page (/us/locations.html), Adobe Audience Manager receive page activity</li><li>3 tracking cookies (AMCVS_7205F0F5559E57A87F000101%40AdobeOrg, mbox, AMCV_7205F0F5559E57A87F000101%40AdobeOrg) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -589,21 +589,21 @@
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         
         <tr>
           <td class="num-col">02</td>
           <td class="cond-col">After Selecting &#x27;Reject All&#x27;</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="state-col"><span class="status status-na"><span class="dot"></span>Not Surfaced</span></td>
+          <td class="vendor-col">No 1-click reject control surfaced on initial arrival</td>
         </tr>
         
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         
         <tr>
@@ -615,20 +615,61 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/content/mma/americas/us/en_us/insights/details/cybersecurity-advisory-services.html)</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/content/mma/americas/us/en_us/insights/details/cybersecurity-advisory-services.html)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Find a Doctor / Provider (/us/locations.html)</td>
+          <td class="cond-col">Sub-Page — Find a Doctor / Provider (/us/locations.html)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>AMCVS_7205F0F5559E57A87F000101%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">marshmma.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>mbox</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">marshmma.com</td>
+          <td class="mono">0.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCV_7205F0F5559E57A87F000101%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">marshmma.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -681,16 +722,6 @@
           </figcaption>
         </figure>
         
-        <figure class="shot" onclick="openLightbox('shots/marsh-agency/test2_after_reject.png', '02 / After Clicking &#x27;Reject All&#x27;')">
-          <div class="shot-frame">
-            <img src="shots/marsh-agency/test2_after_reject.png" alt="02 / After Clicking &#x27;Reject All&#x27;" loading="lazy" />
-          </div>
-          <figcaption>
-            <span>02 / After Clicking &#x27;Reject All&#x27;</span>
-            <span class="zoom-hint">Expand &nearr;</span>
-          </figcaption>
-        </figure>
-        
         <figure class="shot" onclick="openLightbox('shots/marsh-agency/test3_gpc_on.png', '03 / Global Privacy Control (Sec-GPC: 1)')">
           <div class="shot-frame">
             <img src="shots/marsh-agency/test3_gpc_on.png" alt="03 / Global Privacy Control (Sec-GPC: 1)" loading="lazy" />
@@ -733,24 +764,17 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
+          <td><strong>Adobe Audience Manager</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">4</td>
-          <td class="mono">www.google.com</td>
+          <td class="mono">3</td>
+          <td class="mono">dpm.demdex.net</td>
         </tr>
         
         <tr>
           <td><strong>Adobe Analytics / Edge</strong></td>
           <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">4</td>
+          <td class="mono">2</td>
           <td class="mono">marshandmclennan.data.adobedc.net, mercer.tt.omtrdc.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Google Analytics (GA4)</strong></td>
-          <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">3</td>
-          <td class="mono">www.googletagmanager.com</td>
         </tr>
         </tbody>
           </table>
@@ -769,7 +793,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

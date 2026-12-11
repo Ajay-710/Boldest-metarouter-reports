@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,7 +552,7 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;10 ad platforms (Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;6 ad platforms (LinkedIn Insight, Meta (Facebook Pixel), Pinterest) still receive activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
         </div>
 
         <div class="split-2">
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>10 ad platforms (Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel)) still receive activity when Global Privacy Control (GPC) is enabled</li><li>10 ad platforms (Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel)) load before a visitor makes a choice in CookieYes</li><li>On the Site Search page (/search/), Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel) receive page activity</li><li>On the Booking / Appointment page (/personal/mortgages/), Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel) receive page activity</li></ul>
+            <ul class="editorial-list"><li>6 ad platforms (LinkedIn Insight, Meta (Facebook Pixel), Pinterest) still receive activity when Global Privacy Control (GPC) is enabled</li><li>6 ad platforms (LinkedIn Insight, Meta (Facebook Pixel), Pinterest) load before a visitor makes a choice in CookieYes</li><li>On the Site Search page (/search/), LinkedIn Insight, Meta (Facebook Pixel), Pinterest receive page activity</li><li>On the Booking / Appointment page (/personal/mortgages/), LinkedIn Insight, Meta (Facebook Pixel), Pinterest receive page activity</li><li>1 tracking cookie (_fbp) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -588,8 +588,8 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>10 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Reddit, Snapchat, TikTok Pixel, X (Twitter), Xandr (Microsoft)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight, Meta (Facebook Pixel), Pinterest, Snapchat, X (Twitter), Xandr (Microsoft)</td>
         </tr>
         
         <tr>
@@ -602,8 +602,8 @@
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>10 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Reddit, Snapchat, TikTok Pixel, X (Twitter), Xandr (Microsoft)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight, Meta (Facebook Pixel), Pinterest, Snapchat, X (Twitter), Xandr (Microsoft)</td>
         </tr>
         
         <tr>
@@ -615,20 +615,45 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Site Search (/search/)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>10 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Reddit, Snapchat, TikTok Pixel, X (Twitter), Xandr (Microsoft)</td>
+          <td class="cond-col">Sub-Page — Site Search (/search/)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight, Meta (Facebook Pixel), Pinterest, Snapchat, X (Twitter), Xandr (Microsoft)</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/personal/mortgages/)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>10 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, Reddit, Snapchat, TikTok Pixel, X (Twitter), Xandr (Microsoft)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/personal/mortgages/)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight, Meta (Facebook Pixel), Pinterest, Snapchat, X (Twitter), Xandr (Microsoft)</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>_fbp</strong></td>
+          <td>Meta Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">atb.com</td>
+          <td class="mono">90.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -723,34 +748,6 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">27</td>
-          <td class="mono">10829704.fls.doubleclick.net, 17382288.fls.doubleclick.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Snapchat</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">20</td>
-          <td class="mono">pixel.tapad.com, sc-static.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>LinkedIn Insight</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">6</td>
-          <td class="mono">px.ads.linkedin.com, snap.licdn.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Microsoft Advertising (Bing)</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">6</td>
-          <td class="mono">bat.bing.com</td>
-        </tr>
-        
-        <tr>
           <td><strong>Pinterest</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
           <td class="mono">4</td>
@@ -765,38 +762,31 @@
         </tr>
         
         <tr>
-          <td><strong>Reddit</strong></td>
+          <td><strong>X (Twitter)</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
           <td class="mono">2</td>
-          <td class="mono">alb.reddit.com, www.redditstatic.com</td>
+          <td class="mono">static.ads-twitter.com</td>
         </tr>
         
         <tr>
-          <td><strong>TikTok Pixel</strong></td>
+          <td><strong>LinkedIn Insight</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">2</td>
-          <td class="mono">analytics.tiktok.com</td>
+          <td class="mono">1</td>
+          <td class="mono">snap.licdn.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Snapchat</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">sc-static.net</td>
         </tr>
         
         <tr>
           <td><strong>Xandr (Microsoft)</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">2</td>
-          <td class="mono">secure.adnxs.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>X (Twitter)</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
           <td class="mono">1</td>
-          <td class="mono">static.ads-twitter.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Google Analytics (GA4)</strong></td>
-          <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">12</td>
-          <td class="mono">analytics.google.com, www.google-analytics.com</td>
+          <td class="mono">secure.adnxs.com</td>
         </tr>
         </tbody>
           </table>
@@ -815,7 +805,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,7 +552,7 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;Adobe Audience Manager still receive visitor activity after selecting &#x27;Reject all&#x27;.&rdquo;</p>
         </div>
 
         <div class="split-2">
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li></ul>
+            <ul class="editorial-list"><li>Adobe Audience Manager still receive visitor activity after selecting &#x27;Reject all&#x27;</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in OneTrust</li><li>2 tracking cookies (AMCVS_F55D1DEA6499890C0A495F94%40AdobeOrg, AMCV_F55D1DEA6499890C0A495F94%40AdobeOrg) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -595,8 +595,8 @@
         <tr>
           <td class="num-col">02</td>
           <td class="cond-col">After Selecting &#x27;Reject All&#x27;</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         
         <tr>
@@ -615,6 +615,39 @@
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>AMCVS_F55D1DEA6499890C0A495F94%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">3rd-party</span></td>
+          <td class="mono">bnpparibas-am.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCV_F55D1DEA6499890C0A495F94%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">3rd-party</span></td>
+          <td class="mono">bnpparibas-am.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -711,8 +744,8 @@
         <tr>
           <td><strong>Adobe Audience Manager</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">3</td>
-          <td class="mono">bnppam.demdex.net, dpm.demdex.net</td>
+          <td class="mono">2</td>
+          <td class="mono">dpm.demdex.net</td>
         </tr>
         </tbody>
           </table>
@@ -731,7 +764,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

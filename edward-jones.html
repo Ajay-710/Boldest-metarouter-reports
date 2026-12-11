@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,17 +552,17 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;1 ad platform (Google Ads / DoubleClick) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;On the Site Search page (/us-en/search/financial-advisor/results), Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel) receive page activity.&rdquo;</p>
         </div>
 
         <div class="split-2">
           <div class="col-block">
             <h3>What Is Already Working Well</h3>
-            <ul class="editorial-list"><li>Edward Jones has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your existing analytics and marketing stack is already instrumented and ready for server-side consent governance.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
+            <ul class="editorial-list"><li>Edward Jones has already invested in OneTrust, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Global Privacy Control (Sec-GPC: 1) is actively respected — zero external ad endpoints fired under GPC.</li><li>Nothing you own needs to be replaced: OneTrust stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Google Ads / DoubleClick) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Google Ads / DoubleClick) loads before a visitor makes a choice in OneTrust</li><li>On the Find a Doctor / Provider page (/us-en/why-edward-jones/about-us/locations), Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel) receive page activity</li><li>On the Site Search page (/us-en/search/financial-advisor/results), Google Ads / DoubleClick, Index Exchange, LinkedIn Insight receive page activity</li></ul>
+            <ul class="editorial-list"><li>On the Site Search page (/us-en/search/financial-advisor/results), Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel) receive page activity</li><li>2 tracking cookies (_ga, _ga_212ZQGTZEY) were stored in the browser before any visitor consent choice</li><li>1 tracking identifier (_gcl_ls) were written to browser storage (localStorage/sessionStorage) before consent</li></ul>
           </div>
         </div>
       </section>
@@ -588,8 +588,8 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
+          <td class="vendor-col">None observed</td>
         </tr>
         
         <tr>
@@ -602,8 +602,8 @@
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
+          <td class="vendor-col">None observed</td>
         </tr>
         
         <tr>
@@ -615,20 +615,61 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Find a Doctor / Provider (/us-en/why-edward-jones/about-us/locations)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>7 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, The Trade Desk, X (Twitter)</td>
+          <td class="cond-col">Sub-Page — Find a Doctor / Provider (/us-en/why-edward-jones/about-us/locations)</td>
+          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
+          <td class="vendor-col">None observed</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Site Search (/us-en/search/financial-advisor/results)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>8 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, Index Exchange, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, The Trade Desk, X (Twitter)</td>
+          <td class="cond-col">Sub-Page — Site Search (/us-en/search/financial-advisor/results)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>7 Active</span></td>
+          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Meta (Facebook Pixel), Microsoft Advertising (Bing), Pinterest, The Trade Desk, X (Twitter)</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>_ga</strong></td>
+          <td>Google Analytics</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">edwardjones.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_ga_212ZQGTZEY</strong></td>
+          <td>Google Analytics</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">edwardjones.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_gcl_ls</strong></td>
+          <td>Google Ads</td>
+          <td><span class="cat-label">localStorage</span></td>
+          <td class="mono">Browser Storage</td>
+          <td class="mono">Persistent</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -705,41 +746,6 @@
       
 
       
-      <!-- SECTION 05 -->
-      <section class="section" style="margin-bottom:0;">
-        <div class="sec-head">
-          <div class="sec-num">05 / Appendix</div>
-          <h2 class="sec-title">External endpoints observed on initial visit</h2>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Outside Company</th>
-                <th>Category</th>
-                <th>Requests</th>
-                <th>Observed Host(s)</th>
-              </tr>
-            </thead>
-            <tbody>
-        <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">3</td>
-          <td class="mono">ad.doubleclick.net, stats.g.doubleclick.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Google Analytics (GA4)</strong></td>
-          <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">1</td>
-          <td class="mono">analytics.google.com</td>
-        </tr>
-        </tbody>
-          </table>
-        </div>
-      </section>
-      
 
     </div>
   </main>
@@ -752,7 +758,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

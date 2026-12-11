@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>8 ad platforms (Adobe Audience Manager, Google Ads / DoubleClick, Index Exchange) load before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/financial-planning/working-with-financial-advisor/financial-services-app), Adobe Audience Manager, Google Ads / DoubleClick, Index Exchange receive page activity</li><li>On the Booking / Appointment page (/products/ameriprise-bank/credit-cards), Google Ads / DoubleClick, LinkedIn Insight, Lotame receive page activity</li></ul>
+            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>6 ad platforms (Adobe Audience Manager, LinkedIn Insight, Lotame) load before a visitor makes a choice in OneTrust</li><li>On the Condition / Treatment page (/financial-planning/working-with-financial-advisor/financial-services-app), Adobe Audience Manager, LinkedIn Insight, Lotame receive page activity</li><li>On the Booking / Appointment page (/products/ameriprise-bank/credit-cards), Adobe Audience Manager, LinkedIn Insight, Lotame receive page activity</li><li>3 tracking cookies (AMCVS_B1B3678254F600AD0A4C98A5%40AdobeOrg, AMCV_B1B3678254F600AD0A4C98A5%40AdobeOrg, _fbp) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -588,8 +588,8 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>8 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager, Google Ads / DoubleClick, Index Exchange, LinkedIn Insight, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager, LinkedIn Insight, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
         </tr>
         
         <tr>
@@ -615,20 +615,61 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/financial-planning/working-with-financial-advisor/financial-services-app)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>9 Active</span></td>
-          <td class="vendor-col">Adobe Audience Manager, Google Ads / DoubleClick, Index Exchange, LinkedIn Insight, LiveRamp, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/financial-planning/working-with-financial-advisor/financial-services-app)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager, LinkedIn Insight, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/products/ameriprise-bank/credit-cards)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/products/ameriprise-bank/credit-cards)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>6 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
+          <td class="vendor-col">Adobe Audience Manager, LinkedIn Insight, Lotame, Meta (Facebook Pixel), Microsoft Advertising (Bing), The Trade Desk</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>AMCVS_B1B3678254F600AD0A4C98A5%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">ameriprise.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCV_B1B3678254F600AD0A4C98A5%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">ameriprise.com</td>
+          <td class="mono">365.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>_fbp</strong></td>
+          <td>Meta Ads</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">ameriprise.com</td>
+          <td class="mono">90.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -723,45 +764,10 @@
             </thead>
             <tbody>
         <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">19</td>
-          <td class="mono">ad.doubleclick.net, cm.g.doubleclick.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>The Trade Desk</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">16</td>
-          <td class="mono">ib.adnxs.com, insight.adsrvr.org</td>
-        </tr>
-        
-        <tr>
           <td><strong>Lotame</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">12</td>
+          <td class="mono">3</td>
           <td class="mono">bcp.crwdcntrl.net, tags.crwdcntrl.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>LinkedIn Insight</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">6</td>
-          <td class="mono">px.ads.linkedin.com, snap.licdn.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Microsoft Advertising (Bing)</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">6</td>
-          <td class="mono">bat.bing.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Adobe Audience Manager</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">4</td>
-          <td class="mono">ameriprisefinancial.demdex.net, dpm.demdex.net</td>
         </tr>
         
         <tr>
@@ -772,10 +778,31 @@
         </tr>
         
         <tr>
-          <td><strong>Index Exchange</strong></td>
+          <td><strong>Adobe Audience Manager</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">2</td>
+          <td class="mono">dpm.demdex.net</td>
+        </tr>
+        
+        <tr>
+          <td><strong>LinkedIn Insight</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">2</td>
+          <td class="mono">snap.licdn.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>The Trade Desk</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">2</td>
+          <td class="mono">insight.adsrvr.org, js.adsrvr.org</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Microsoft Advertising (Bing)</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
           <td class="mono">1</td>
-          <td class="mono">dsum-sec.casalemedia.com</td>
+          <td class="mono">bat.bing.com</td>
         </tr>
         
         <tr>
@@ -808,7 +835,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

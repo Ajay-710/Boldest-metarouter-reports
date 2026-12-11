@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,17 +552,17 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;2 ad platforms (Google Ads / DoubleClick, LinkedIn Insight) load before a visitor makes a choice in Osano.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;1 ad platform (LinkedIn Insight) still receives activity when Global Privacy Control (GPC) is enabled.&rdquo;</p>
         </div>
 
         <div class="split-2">
           <div class="col-block">
             <h3>What Is Already Working Well</h3>
-            <ul class="editorial-list"><li>Alliant Employee Benefits- Western Region has already invested in Osano, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Global Privacy Control (Sec-GPC: 1) is actively respected — zero external ad endpoints fired under GPC.</li><li>Nothing you own needs to be replaced: Osano stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
+            <ul class="editorial-list"><li>Alliant Employee Benefits- Western Region has already invested in Osano, putting your digital team ahead of peers still building baseline visitor choice flows.</li><li>Your existing analytics and marketing stack is already instrumented and ready for server-side consent governance.</li><li>Nothing you own needs to be replaced: Osano stays the source of truth while server-side routing enforces every visitor choice consistently.</li></ul>
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>2 ad platforms (Google Ads / DoubleClick, LinkedIn Insight) load before a visitor makes a choice in Osano</li><li>On the Condition / Treatment page (/risk-management/alliant-specialty/healthcare/), Google Ads / DoubleClick, LinkedIn Insight receive page activity</li><li>On the Booking / Appointment page (/risk-management/risk-solutions/trade-credit-new/), LinkedIn Insight receive page activity</li></ul>
+            <ul class="editorial-list"><li>1 ad platform (LinkedIn Insight) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (LinkedIn Insight) loads before a visitor makes a choice in Osano</li><li>On the Condition / Treatment page (/risk-management/alliant-specialty/healthcare/), LinkedIn Insight receive page activity</li><li>On the Booking / Appointment page (/risk-management/risk-solutions/trade-credit-new/), LinkedIn Insight receive page activity</li></ul>
           </div>
         </div>
       </section>
@@ -588,8 +588,8 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight</td>
         </tr>
         
         <tr>
@@ -602,8 +602,8 @@
         <tr>
           <td class="num-col">03</td>
           <td class="cond-col">With Global Privacy Control (Sec-GPC: 1) On</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight</td>
         </tr>
         
         <tr>
@@ -615,20 +615,22 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/risk-management/alliant-specialty/healthcare/)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick, LinkedIn Insight</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/risk-management/alliant-specialty/healthcare/)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">LinkedIn Insight</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/risk-management/risk-solutions/trade-credit-new/)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/risk-management/risk-solutions/trade-credit-new/)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
           <td class="vendor-col">LinkedIn Insight</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -725,29 +727,15 @@
         <tr>
           <td><strong>LinkedIn Insight</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">6</td>
-          <td class="mono">px.ads.linkedin.com, snap.licdn.com</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Google Ads / DoubleClick</strong></td>
-          <td><span class="cat-label">Ad / Marketing</span></td>
           <td class="mono">1</td>
-          <td class="mono">stats.g.doubleclick.net</td>
-        </tr>
-        
-        <tr>
-          <td><strong>Google Analytics (GA4)</strong></td>
-          <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">4</td>
-          <td class="mono">analytics.google.com, www.google-analytics.com</td>
+          <td class="mono">snap.licdn.com</td>
         </tr>
         
         <tr>
           <td><strong>Hotjar</strong></td>
           <td><span class="cat-label">Session Replay</span></td>
-          <td class="mono">2</td>
-          <td class="mono">script.hotjar.com, static.hotjar.com</td>
+          <td class="mono">1</td>
+          <td class="mono">static.hotjar.com</td>
         </tr>
         </tbody>
           </table>
@@ -766,7 +754,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

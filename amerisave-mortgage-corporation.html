@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -552,7 +552,7 @@
 
         <div class="thesis-row">
           <div></div>
-          <p class="thesis-quote">&ldquo;On the Booking / Appointment page (/quote/v1/home), Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity.&rdquo;</p>
+          <p class="thesis-quote">&ldquo;Google Ads / DoubleClick, Meta (Facebook Pixel) still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;.&rdquo;</p>
         </div>
 
         <div class="split-2">
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>On the Booking / Appointment page (/quote/v1/home), Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li><li>On the Condition / Treatment page (/about), Google Ads / DoubleClick receive page activity</li></ul>
+            <ul class="editorial-list"><li>Google Ads / DoubleClick, Meta (Facebook Pixel) still receive signals after opting out via &#x27;Do Not Sell or Share&#x27;</li><li>2 ad platforms (Google Ads / DoubleClick, Meta (Facebook Pixel)) load before a visitor makes a choice in OneTrust</li><li>On the Booking / Appointment page (/quote/v1/home), Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li><li>On the Internal Page page (/about), Google Ads / DoubleClick, Meta (Facebook Pixel) receive page activity</li></ul>
           </div>
         </div>
       </section>
@@ -588,15 +588,15 @@
         <tr>
           <td class="num-col">01</td>
           <td class="cond-col">Fresh Visit — Before Any Choice</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
+          <td class="vendor-col">Google Ads / DoubleClick, Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">02</td>
           <td class="cond-col">After Selecting &#x27;Reject All&#x27;</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-na"><span class="dot"></span>Not Surfaced</span></td>
+          <td class="vendor-col">No 1-click reject control surfaced on initial arrival</td>
         </tr>
         
         <tr>
@@ -609,26 +609,28 @@
         <tr>
           <td class="num-col">04</td>
           <td class="cond-col">After &#x27;Do Not Sell or Share&#x27; Opt-Out</td>
-          <td class="state-col"><span class="status status-ok"><span class="dot"></span>Respected (0 Active)</span></td>
-          <td class="vendor-col">None observed</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
+          <td class="vendor-col">Google Ads / DoubleClick, Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Booking / Appointment (/quote/v1/home)</td>
+          <td class="cond-col">Sub-Page — Booking / Appointment (/quote/v1/home)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
           <td class="vendor-col">Google Ads / DoubleClick, Meta (Facebook Pixel)</td>
         </tr>
         
         <tr>
           <td class="num-col">06</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/about)</td>
-          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
-          <td class="vendor-col">Google Ads / DoubleClick</td>
+          <td class="cond-col">Sub-Page — Internal Page (/about)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>2 Active</span></td>
+          <td class="vendor-col">Google Ads / DoubleClick, Meta (Facebook Pixel)</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -681,16 +683,6 @@
           </figcaption>
         </figure>
         
-        <figure class="shot" onclick="openLightbox('shots/amerisave-mortgage-corporation/test2_after_reject.png', '02 / After Clicking &#x27;Reject All&#x27;')">
-          <div class="shot-frame">
-            <img src="shots/amerisave-mortgage-corporation/test2_after_reject.png" alt="02 / After Clicking &#x27;Reject All&#x27;" loading="lazy" />
-          </div>
-          <figcaption>
-            <span>02 / After Clicking &#x27;Reject All&#x27;</span>
-            <span class="zoom-hint">Expand &nearr;</span>
-          </figcaption>
-        </figure>
-        
         <figure class="shot" onclick="openLightbox('shots/amerisave-mortgage-corporation/test3_gpc_on.png', '03 / Global Privacy Control (Sec-GPC: 1)')">
           <div class="shot-frame">
             <img src="shots/amerisave-mortgage-corporation/test3_gpc_on.png" alt="03 / Global Privacy Control (Sec-GPC: 1)" loading="lazy" />
@@ -725,6 +717,41 @@
       
 
       
+      <!-- SECTION 05 -->
+      <section class="section" style="margin-bottom:0;">
+        <div class="sec-head">
+          <div class="sec-num">05 / Appendix</div>
+          <h2 class="sec-title">External endpoints observed on initial visit</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Outside Company</th>
+                <th>Category</th>
+                <th>Requests</th>
+                <th>Observed Host(s)</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td><strong>Google Ads / DoubleClick</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">www.googleadservices.com</td>
+        </tr>
+        
+        <tr>
+          <td><strong>Meta (Facebook Pixel)</strong></td>
+          <td><span class="cat-label">Ad / Marketing</span></td>
+          <td class="mono">1</td>
+          <td class="mono">connect.facebook.net</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+      </section>
+      
 
     </div>
   </main>
@@ -737,7 +764,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>

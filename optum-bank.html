@@ -534,7 +534,7 @@
         </div>
         <div class="meta-item">
           <div class="m-k">Test Date</div>
-          <div class="m-v">2026-12-09</div>
+          <div class="m-v">2026-12-11</div>
         </div>
       </div>
     </div>
@@ -562,7 +562,7 @@
           </div>
           <div class="col-block">
             <h3>Observed Gaps in Fresh Browser Visits</h3>
-            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in TrustArc</li><li>On the Condition / Treatment page (/medicare-advantage-medical-savings-accounts.html), Adobe Audience Manager receive page activity</li></ul>
+            <ul class="editorial-list"><li>1 ad platform (Adobe Audience Manager) still receives activity when Global Privacy Control (GPC) is enabled</li><li>1 ad platform (Adobe Audience Manager) loads before a visitor makes a choice in TrustArc</li><li>On the Condition / Treatment page (/medicare-advantage-medical-savings-accounts.html), Adobe Audience Manager receive page activity</li><li>On the Internal Page page (/content/optumbank5/en.html), Adobe Audience Manager receive page activity</li><li>3 tracking cookies (mbox, AMCVS_8E391C8B533058250A490D4D%40AdobeOrg, AMCV_8E391C8B533058250A490D4D%40AdobeOrg) were stored in the browser before any visitor consent choice</li></ul>
           </div>
         </div>
       </section>
@@ -615,13 +615,61 @@
         
         <tr>
           <td class="num-col">05</td>
-          <td class="cond-col">Sensitive Page — Condition / Treatment (/medicare-advantage-medical-savings-accounts.html)</td>
+          <td class="cond-col">Sub-Page — Condition / Treatment (/medicare-advantage-medical-savings-accounts.html)</td>
+          <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
+          <td class="vendor-col">Adobe Audience Manager</td>
+        </tr>
+        
+        <tr>
+          <td class="num-col">06</td>
+          <td class="cond-col">Sub-Page — Internal Page (/content/optumbank5/en.html)</td>
           <td class="state-col"><span class="status status-gap"><span class="dot"></span>1 Active</span></td>
           <td class="vendor-col">Adobe Audience Manager</td>
         </tr>
         </tbody>
           </table>
         </div>
+
+        
+        <div class="table-wrap" style="margin-top:24px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Cookie / Storage Key (Pre-Consent)</th>
+                <th>Vendor</th>
+                <th>Scope</th>
+                <th>Domain / Location</th>
+                <th>Lifetime</th>
+              </tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td class="mono"><strong>mbox</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">optumbank.com</td>
+          <td class="mono">0.0d</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCVS_8E391C8B533058250A490D4D%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">optumbank.com</td>
+          <td class="mono">Session</td>
+        </tr>
+        
+        <tr>
+          <td class="mono"><strong>AMCV_8E391C8B533058250A490D4D%40AdobeOrg</strong></td>
+          <td>Adobe Experience / Audience</td>
+          <td><span class="cat-label">1st-party</span></td>
+          <td class="mono">optumbank.com</td>
+          <td class="mono">400.0d</td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+        
       </section>
 
       <!-- SECTION 03 -->
@@ -718,15 +766,15 @@
         <tr>
           <td><strong>Adobe Audience Manager</strong></td>
           <td><span class="cat-label">Ad / Marketing</span></td>
-          <td class="mono">2</td>
+          <td class="mono">4</td>
           <td class="mono">adobedc.demdex.net, dpm.demdex.net</td>
         </tr>
         
         <tr>
           <td><strong>Adobe Analytics / Edge</strong></td>
           <td><span class="cat-label">Analytics</span></td>
-          <td class="mono">2</td>
-          <td class="mono">smetrics.optum.com, unitedhealthgroup.tt.omtrdc.net</td>
+          <td class="mono">3</td>
+          <td class="mono">smetrics.optum.com, unitedhealthgroup.data.adobedc.net</td>
         </tr>
         </tbody>
           </table>
@@ -745,7 +793,7 @@
       </div>
       <div class="closer-right">
         <img src="brand/boldest_logo_white.png" alt="Boldest" class="closer-logo" />
-        <div class="closer-meta">Fresh browser test &bull; 2026-12-09</div>
+        <div class="closer-meta">Fresh browser test &bull; 2026-12-11</div>
       </div>
     </div>
   </footer>
